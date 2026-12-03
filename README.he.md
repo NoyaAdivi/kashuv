@@ -15,6 +15,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/kashuv?color=DAD5FF&labelColor=5548C8" alt="רישיון"></a>
+  <a href="https://github.com/NoyaAdivi/kashuv/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/NoyaAdivi/kashuv/tests.yml?branch=main&label=tests&labelColor=1F7350" alt="Tests"></a>
   <a href="https://github.com/NoyaAdivi/kashuv/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/kashuv?color=FFD5C9&labelColor=A8483A" alt="עדכון אחרון"></a>
   <a href="https://github.com/NoyaAdivi/kashuv"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/kashuv?color=D9F3E7&labelColor=1F7350" alt="שפה עיקרית"></a>
   <a href="#tech-stack"><img src="https://img.shields.io/badge/cost-%240-FBD5E0?labelColor=A03A5C" alt="עלות: 0"></a>

@@ -1,2 +1,7 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Count only the Python code in the GitHub language bar (the web demo is not counted)
+*.js linguist-detectable=false
+*.html linguist-detectable=false
+*.css linguist-detectable=false
