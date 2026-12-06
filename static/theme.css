@@ -1,0 +1,73 @@
+/* =====================================================================
+   Kashuv · "Sound studio" design
+   Aqua and violet: headphones, a waveform that dances to the lecture and
+   caption words that appear one after the other, like live subtitles.
+   The top bar keeps one quiet settings menu and the current page no
+   longer slides around.
+   ===================================================================== */
+:root{
+  --sk-paper:#ffffff; --sk-ink:#1d2340; --sk-line:#d8eef0; --sk-soft:#eefafa; --sk-accent:#0f7c80; --sk-shadow:rgba(20,60,70,.12);
+  --sk-display:"Rubik Vinyl","Rubik",system-ui,sans-serif; --sk-body:"Assistant",system-ui,sans-serif;
+  --ks-aqua:#c9f1ef; --ks-aqua-d:#0f7c80; --ks-violet:#e0d6ff; --ks-violet-d:#5a3fc0;
+  --bg:#f4fbfb; --surface:#ffffff; --surface-2:#eef8f8; --ink:#1d2340; --muted:#5d6a80; --line:#d8eef0;
+  --peach:#9fdcd8; --peach-soft:#dcf5f3; --peach-deep:#0f7c80; --lilac:#7b62e0; --lilac-soft:#ebe5ff;
+  --font-display:"Rubik Vinyl","Rubik",sans-serif; --font-ui:"Assistant","Rubik",system-ui,sans-serif;
+}
+html[data-theme="dark"],html.dark,body.dark{
+  --sk-paper:#14202a; --sk-ink:#e8f6f6; --sk-line:#23404a; --sk-soft:#182a33; --sk-accent:#7fe3e0;
+  --ks-aqua:#16393d; --ks-aqua-d:#7fe3e0; --ks-violet:#2c2458; --ks-violet-d:#c2b2ff;
+}
+body{ background:radial-gradient(900px 600px at 100% 0,#d4f4f2 0,transparent 60%),radial-gradient(800px 600px at 0 100%,#e7e0ff 0,transparent 60%),#f4fbfb!important }
+.blobs{ display:none!important }
+h1{ font-family:var(--sk-display)!important; font-weight:400!important; letter-spacing:.5px }
+h2,h3{ font-family:var(--sk-body)!important; font-weight:800!important }
+.site-head{ position:sticky; top:0; z-index:50; background:var(--sk-paper)!important; border-bottom:1.5px solid var(--sk-line); backdrop-filter:none!important }
+.site-head .nav-pill{ display:none!important }
+.site-head nav a{ transform:none!important; border-radius:14px }
+.site-head nav a[aria-current="page"]{ background:var(--ks-aqua)!important; color:var(--ks-aqua-d)!important; font-weight:700 }
+.site-head nav a:hover{ background:var(--sk-soft) }
+.sk-scene{ height:150px; margin:16px 0 0; max-width:440px }
+.kw{ fill:var(--ks-aqua-d); opacity:.75; transform-box:fill-box; transform-origin:center; animation:ks-wave 1.1s ease-in-out infinite }
+.kw:nth-child(3n+2){ fill:var(--ks-violet-d); animation-delay:-.3s; animation-duration:.9s } .kw:nth-child(3n){ animation-delay:-.6s; animation-duration:1.3s } .kw:nth-child(4n){ animation-delay:-.15s }
+@keyframes ks-wave{ 0%,100%{ transform:scaleY(.25) } 50%{ transform:scaleY(1) } }
+.ks-w{ transform-box:fill-box; transform-origin:right; animation:ks-word 5s ease infinite } .ks-w.w2{ animation-delay:.5s } .ks-w.w3{ animation-delay:1s } .ks-w.w4{ animation-delay:1.5s }
+html[dir=ltr] .ks-w{ transform-origin:left }
+@keyframes ks-word{ 0%,5%{ transform:scaleX(0) } 15%,85%{ transform:scaleX(1) } 95%,100%{ transform:scaleX(0) } }
+.ks-rec{ animation:ks-rec 1.2s steps(2) infinite } @keyframes ks-rec{ 50%{ opacity:.2 } }
+.ks-head{ animation:ks-bob 3s ease-in-out infinite } @keyframes ks-bob{ 0%,100%{ transform:translate(40px,30px) } 50%{ transform:translate(40px,24px) rotate(-3deg) } }
+/* cards: studio panels */
+.card{ background:var(--sk-paper)!important; border:2px solid var(--sk-line)!important; border-radius:22px!important; box-shadow:0 14px 26px -22px rgba(20,60,70,.45)!important; border-inline-start:6px solid var(--ks-aqua-d)!important }
+.card:nth-of-type(2n){ border-inline-start-color:var(--ks-violet-d)!important }
+.card:hover,.btn:hover,.chip:hover,.choice:hover{ transform:none!important }
+.btn.primary,.btn:not(.ghost):not(.soft):not(.icon-btn){ background:var(--ks-aqua)!important; color:var(--ks-aqua-d)!important; border:2px solid color-mix(in srgb,var(--ks-aqua-d) 40%,transparent)!important; box-shadow:0 3px 0 color-mix(in srgb,var(--ks-aqua-d) 35%,transparent)!important }
+
+/* ---------- fonts: soft and round (Varela Round for titles, Rubik for text) ---------- */
+:root{ --sk-display:"Varela Round","Rubik",system-ui,sans-serif; --sk-body:"Rubik",system-ui,sans-serif; --gr-mono:"Rubik",system-ui,sans-serif; --lk-mono:"Rubik",system-ui,sans-serif;
+  --font:"Rubik",system-ui,sans-serif; --font-display:"Varela Round","Rubik",sans-serif; --font-ui:"Rubik",system-ui,sans-serif; --font-body:"Rubik",system-ui,sans-serif }
+body,button,input,select,textarea{ font-family:"Rubik",system-ui,sans-serif }
+h1,h2,h3,.brand,.brand span,.brand b,.brand-txt b,.brand-text b,.hero-title,.sk-scene text{ font-family:"Varela Round","Rubik",system-ui,sans-serif!important; font-weight:400!important; letter-spacing:0!important; font-style:normal!important }
+
+/* ---------- shared pieces of this design layer ---------- */
+.sk-scene{ position:relative; height:190px; margin:18px auto 4px; max-width:520px; pointer-events:none }
+.sk-scene svg{ width:100%; height:100%; display:block; overflow:visible }
+.sk-scene text{ font-family:var(--sk-display) }
+/* the top bar stays put: no hover jumps or sliding pieces in it */
+.sk-calm,.sk-calm *{ transition-property:background-color,color,border-color!important; transition-duration:.2s!important; animation:none!important }
+.sk-calm a:hover,.sk-calm button:hover{ transform:none!important }
+/* the settings menu */
+.sk-cfgw{ position:relative; display:inline-flex; flex:none }
+.sk-cfg{ display:inline-flex; align-items:center; gap:8px; height:42px; padding:0 14px; border-radius:14px; border:1.5px solid var(--sk-line); background:var(--sk-paper); color:var(--sk-ink); font:600 .92rem var(--sk-body); cursor:pointer }
+.sk-cfg:hover{ background:var(--sk-soft) }
+.sk-cfg:focus-visible{ outline:3px solid var(--sk-accent); outline-offset:2px }
+@media (max-width:640px){ .sk-cfg-t{ display:none } .sk-cfg{ width:42px; padding:0; justify-content:center } }
+.sk-panel{ position:absolute; top:calc(100% + 8px); inset-inline-end:0; z-index:1000; min-width:220px; padding:8px; border-radius:18px; background:var(--sk-paper); border:1.5px solid var(--sk-line); box-shadow:0 22px 40px -18px rgba(40,30,60,.35) }
+.sk-panel[hidden]{ display:none }
+.sk-row{ display:flex; align-items:center; justify-content:space-between; gap:14px; padding:8px 10px; border-radius:12px; color:var(--sk-ink); font:600 .92rem var(--sk-body) }
+.sk-row:hover{ background:var(--sk-soft) }
+.sk-row > :not(.sk-l){ flex:none; transform:none!important }
+.sk-bgfx{ position:fixed; inset:0; z-index:-1; pointer-events:none; overflow:hidden }
+.sk-bgfx i{ position:absolute; font-style:normal; font-size:24px; opacity:.2; animation:sk-drift 46s linear infinite }
+.sk-bgfx i:nth-child(1){ top:16%; animation-delay:-6s } .sk-bgfx i:nth-child(2){ top:48%; animation-duration:58s; animation-delay:-30s; font-size:18px } .sk-bgfx i:nth-child(3){ top:78%; animation-duration:52s; animation-delay:-18s } .sk-bgfx i:nth-child(4){ top:32%; animation-duration:64s; animation-delay:-44s; font-size:16px }
+@keyframes sk-drift{ from{ left:104%; transform:translateY(0) rotate(0) } 50%{ transform:translateY(-40px) rotate(14deg) } to{ left:-6%; transform:translateY(0) rotate(0) } }
+@media (prefers-reduced-motion:reduce){ .sk-scene *,.sk-bgfx i{ animation:none!important } }
+html.nk-still .sk-scene *,html.nk-still .sk-bgfx i{ animation:none!important }
