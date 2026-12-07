@@ -34,38 +34,6 @@
     host.classList.add('sk-hero');
   }
 
-  /* one settings button instead of a row of small ones */
-  function menu() {
-    const head = $(CFG.head);
-    if (!head || head.querySelector('.sk-cfg')) return;
-    const items = CFG.move.map(m => ({ m, el: $(m.sel) })).filter(x => x.el);
-    if (!items.length) return;
-    const wrap = document.createElement('div');
-    wrap.className = 'sk-cfgw';
-    wrap.innerHTML = `<button type="button" class="sk-cfg" aria-expanded="false" aria-controls="sk-panel"><span aria-hidden="true">⚙️</span><b class="sk-cfg-t"></b></button><div class="sk-panel" id="sk-panel" role="menu" hidden></div>`;
-    const btn = wrap.firstElementChild, panel = wrap.lastElementChild;
-    items.forEach(({ m, el }) => {
-      const row = document.createElement('div');
-      row.className = 'sk-row';
-      row.innerHTML = `<span class="sk-l"></span>`;
-      row.firstElementChild.dataset.he = m.he; row.firstElementChild.dataset.en = m.en;
-      row.appendChild(el);
-      panel.appendChild(row);
-    });
-    (CFG.headAnchor ? $(CFG.headAnchor) : head).appendChild(wrap);
-    const label = () => {
-      btn.querySelector('.sk-cfg-t').textContent = EN() ? 'Settings' : 'הגדרות';
-      btn.setAttribute('aria-label', EN() ? 'Settings' : 'הגדרות');
-      panel.querySelectorAll('.sk-l').forEach(l => { l.textContent = EN() ? l.dataset.en : l.dataset.he; });
-    };
-    label();
-    new MutationObserver(label).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
-    const close = () => { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); };
-    btn.addEventListener('click', e => { e.stopPropagation(); const open = panel.hidden; panel.hidden = !open; btn.setAttribute('aria-expanded', String(open)); });
-    document.addEventListener('click', e => { if (!wrap.contains(e.target)) close(); });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !panel.hidden) { close(); btn.focus(); } });
-  }
-
   function bgfx() {
     if (!CFG.float || document.querySelector('.sk-bgfx')) return;
     const f = document.createElement('div');
@@ -74,7 +42,7 @@
     document.body.prepend(f);
   }
 
-  function run() { if (CFG.calm) document.querySelectorAll(CFG.calm).forEach(e => e.classList.add('sk-calm')); scene(); menu(); bgfx(); }
+  function run() { if (CFG.calm) document.querySelectorAll(CFG.calm).forEach(e => e.classList.add('sk-calm')); scene(); bgfx(); }
   function start() {
     run();
     let q = false;

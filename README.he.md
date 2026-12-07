@@ -6,7 +6,7 @@
 
 <p align="center"><a href="README.md"><img src="docs/readme/lang-en.svg" height="44" alt="Read in English"></a></p>
 
-<p align="center" id="sk-design"><b>🎨 <a href="static/theme.css">עיצוב משלו</a>:</b> אולפן סאונד: טורקיז וסגול, אוזניות, גל קול שרוקד ומילים שמופיעות כמו כתוביות חיות.<br>בסרגל העליון יש תפריט <b>⚙️ הגדרות</b> אחד ושקט (שפה, מצב כהה), והוא לא זז.</p>
+<p align="center" id="sk-design"><b>🎨 <a href="static/theme.css">עיצוב משלו</a>:</b> אולפן סאונד: טורקיז וסגול, אוזניות, גל קול שרוקד ומילים שמופיעות כמו כתוביות חיות.<br>בסרגל העליון יש כפתורים פשוטים לשפה ולמצב כהה, והוא לא זז.</p>
 
 <p align="center">
   <a href="https://noyaadivi.github.io/kashuv/"><img src="https://img.shields.io/badge/לדמו_באתר-FBD5E0?style=for-the-badge&logo=googlechrome&logoColor=A03A5C" alt="לדמו באתר"></a>
