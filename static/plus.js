@@ -233,6 +233,7 @@ function tour(force = false) {
     ['#recent .card', L('📒 סיכום מוכן', '📒 A finished summary'), L('מפת ההרצאה, כרטיסיות תרגול, מושגים, ושאלות על ההקלטה.', 'A lecture map, practice cards, concepts and questions about the recording.')],
     ['[data-nav=stats]', L('📊 ההתקדמות שלך', '📊 Your progress'), L('כמה הקשבת, רצף ימים והנושאים שהכי חוזרים.', 'How much you listened, your streak and your top topics.')],
   ];
+  document.querySelectorAll('.tour,.tour-ring').forEach((n) => n.remove());
   let i = 0;
   const box = document.createElement('div'); box.className = 'tour'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'false');
   const ring = document.createElement('div'); ring.className = 'tour-ring'; ring.setAttribute('aria-hidden', 'true');
