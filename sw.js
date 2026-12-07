@@ -1,6 +1,6 @@
 /* Service worker: makes Kashuv an installable app that also opens offline.
    It lives in the project root so it controls the whole site, locally and on GitHub Pages. */
-const VERSION = 'kashuv-v10';
+const VERSION = 'kashuv-v11';
 const SHELL = ['./', 'static/style.css', 'static/theme.css', 'static/theme.js', 'static/app.js', 'static/plus.js', 'static/motion.js', 'static/a11y.js', 'static/logo.svg', 'static/noya-app.js',
   'static/faq.js', 'static/manifest.webmanifest', 'static/icons/icon-192.png'];
 

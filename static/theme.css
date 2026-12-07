@@ -71,3 +71,8 @@ h1,h2,h3,.brand,.brand span,.brand b,.brand-txt b,.brand-text b,.hero-title,.sk-
 @keyframes sk-drift{ from{ left:104%; transform:translateY(0) rotate(0) } 50%{ transform:translateY(-40px) rotate(14deg) } to{ left:-6%; transform:translateY(0) rotate(0) } }
 @media (prefers-reduced-motion:reduce){ .sk-scene *,.sk-bgfx i{ animation:none!important } }
 html.nk-still .sk-scene *,html.nk-still .sk-bgfx i{ animation:none!important }
+
+/* ---------- the menu: always in the middle of the top bar, and it never moves ---------- */
+header.site-head{ position:sticky!important; top:0; z-index:60 }
+header.site-head nav a{ transform:none!important; transition:background-color .2s ease,color .2s ease!important }
+@media (min-width:1100px){ header.site-head{ position:sticky!important } header.site-head > nav{ position:absolute!important; left:50%; top:50%; transform:translate(-50%,-50%)!important; margin:0!important } }
