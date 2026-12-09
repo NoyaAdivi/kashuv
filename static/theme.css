@@ -92,3 +92,14 @@ html:not([data-theme="dark"]) section.choices div.card.choice a.btn.lilac{color:
 html:not([data-theme="dark"]) a.card.pop div.chips span.chip{color:rgb(102,72,219)!important}
 html:not([data-theme="dark"]) #faq div.na-head span.na-eye{color:rgb(99,82,219)!important}
 html:not([data-theme="dark"]) button.na-q span.na-t span.na-tag{color:rgb(99,82,219)!important}
+
+/* polish 2 */
+html:not([data-theme="dark"]) .na-eye,html:not([data-theme="dark"]) .na-tag{color:#167A7D!important}
+.to-top,.na-top{background:#DDF6F4!important;color:#167A7D!important;border-color:transparent!important}
+html:not([data-theme="dark"]) div.choices div.card.choice span.choice-tag{color:rgb(14,115,119)!important}
+html:not([data-theme="dark"]) p.foot-credit a.foot-name span{color:rgb(102,72,219)!important}
+html:not([data-theme="dark"]) #main div.section-title span.chip{color:rgb(135,90,4)!important}
+html:not([data-theme="dark"]) div.kpis div.card.kpi b.count{color:rgb(44,121,116)!important}
+html:not([data-theme="dark"]) fieldset.sources label.source.pop small{color:rgb(89,101,122)!important}
+html:not([data-theme="dark"]) #go{color:rgb(13,106,110)!important}
+html:not([data-theme="dark"]) section.card.pop div.cloud a.chip.pop{color:rgb(102,72,219)!important}

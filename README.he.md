@@ -16,11 +16,11 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/kashuv?color=DAD5FF&labelColor=5548C8" alt="רישיון"></a>
-  <a href="https://github.com/NoyaAdivi/kashuv/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/NoyaAdivi/kashuv/tests.yml?branch=main&label=tests&labelColor=1F7350" alt="Tests"></a>
-  <a href="https://github.com/NoyaAdivi/kashuv/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/kashuv?color=FFD5C9&labelColor=A8483A" alt="עדכון אחרון"></a>
-  <a href="https://github.com/NoyaAdivi/kashuv"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/kashuv?color=D9F3E7&labelColor=1F7350" alt="שפה עיקרית"></a>
-  <a href="#tech-stack"><img src="https://img.shields.io/badge/cost-%240-FBD5E0?labelColor=A03A5C" alt="עלות: 0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/NoyaAdivi/kashuv?color=DDF6F4&labelColor=167A7D" alt="רישיון"></a>
+  <a href="https://github.com/NoyaAdivi/kashuv/actions/workflows/tests.yml"><img src="https://img.shields.io/github/actions/workflow/status/NoyaAdivi/kashuv/tests.yml?branch=main&label=tests&labelColor=167A7D" alt="Tests"></a>
+  <a href="https://github.com/NoyaAdivi/kashuv/commits/main"><img src="https://img.shields.io/github/last-commit/NoyaAdivi/kashuv?color=DDF6F4&labelColor=167A7D" alt="עדכון אחרון"></a>
+  <a href="https://github.com/NoyaAdivi/kashuv"><img src="https://img.shields.io/github/languages/top/NoyaAdivi/kashuv?color=DDF6F4&labelColor=167A7D" alt="שפה עיקרית"></a>
+  <a href="#tech-stack"><img src="https://img.shields.io/badge/cost-%240-FBD5E0?labelColor=167A7D" alt="עלות: 0"></a>
 </p>
 
 <h3 align="center">להיות קשובה בכל זום, הרצאה ושיעור, ולא לאבד את החוט אף פעם.</h3>
@@ -104,14 +104,14 @@ flowchart LR
   D -->|כל 2 דקות| E[Ollama<br/>מודל שפה מקומי]
   E --> G([✨ סיכום מתעדכן<br/>🙈 מה פספסתי?])
   D -->|כשמסיימים| H([📒 סיכום מלא<br/>מושגים · משימות · תרגול])
-  style A fill:#E8E4FF,stroke:#6F60F0,color:#2C2668
-  style F fill:#E8E4FF,stroke:#6F60F0,color:#2C2668
-  style M fill:#E8E4FF,stroke:#6F60F0,color:#2C2668
-  style B fill:#FFE6DE,stroke:#E36E57,color:#2C2668
-  style C fill:#FFE6DE,stroke:#E36E57,color:#2C2668
-  style D fill:#D9F3E7,stroke:#1F7350,color:#1F4D38
+  style A fill:#EFEBFF,stroke:#7B62E0,color:#2C2668
+  style F fill:#EFEBFF,stroke:#7B62E0,color:#2C2668
+  style M fill:#EFEBFF,stroke:#7B62E0,color:#2C2668
+  style B fill:#DDF6F4,stroke:#1F9C9F,color:#2C2668
+  style C fill:#DDF6F4,stroke:#1F9C9F,color:#2C2668
+  style D fill:#DDF6F4,stroke:#1F7350,color:#1F4D38
   style E fill:#FFF1C9,stroke:#B98A1E,color:#5C4410
-  style G fill:#DAD5FF,stroke:#5548C8,color:#2C2668
+  style G fill:#DAD5FF,stroke:#5E48C0,color:#2C2668
   style H fill:#FBD5E0,stroke:#A03A5C,color:#5C1F33
 ```
 
