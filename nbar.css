@@ -1,0 +1,37 @@
+/* one top bar for every site: the same look everywhere, it stays in place and never moves */
+:root{ --nb-h:69px; --nb-bg:#fff; --nb-ink:#17283a; --nb-line:#d8eef0; --nb-soft:#eefafa; --nb-acc:#0f7c80 }
+html[data-theme="dark"],html.dark,body.dark,body[data-theme="dark"]{ --nb-bg:#1b2130; --nb-ink:#eef1f8; --nb-line:#2e3648; --nb-soft:#283043; --nb-acc:#7fd3d6 }
+header.site-head{ display:none!important }
+html.has-nbar body{ padding-top:var(--nb-h)!important }
+html.has-nbar{ scroll-padding-top:calc(var(--nb-h) + 12px) }
+.nbar{ position:fixed!important; top:0; left:0; right:0; z-index:1000; height:var(--nb-h); background:var(--nb-bg); border-bottom:1px solid var(--nb-line); color:var(--nb-ink); font-family:"Rubik",system-ui,sans-serif; transform:none!important; animation:none!important; transition:none!important }
+.nbar *{ animation:none!important; box-sizing:border-box }
+.nbar .nb-wrap{ position:relative; max-width:1140px; height:68px; margin:0 auto; padding:0 22px; display:flex; align-items:center; justify-content:space-between; gap:12px }
+.nbar .nb-brand{ display:flex; align-items:center; gap:10px; height:40px; color:var(--nb-ink); text-decoration:none; font:400 1.45rem/1 "Varela Round","Rubik",system-ui,sans-serif; white-space:nowrap }
+.nbar .nb-brand img{ width:40px; height:40px; border-radius:12px; flex:none }
+.nbar .nb-brand b{ font-weight:400; color:var(--nb-acc) }
+.nbar .nb-links{ position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); display:flex; align-items:center; gap:2px; white-space:nowrap }
+.nbar .nb-links a{ display:block; border:0; box-shadow:none; background:transparent; padding:8px 12px; border-radius:12px; color:var(--nb-ink); font:600 1rem "Rubik",system-ui,sans-serif; text-decoration:none; transition:background-color .2s ease,color .2s ease }
+.nbar .nb-links a::before,.nbar .nb-links a::after{ display:none!important }
+.nbar .nb-links a:hover{ background:var(--nb-soft) }
+.nbar .nb-links a.on{ background:var(--nb-soft); color:var(--nb-acc) }
+.nbar .nb-tools{ display:flex; align-items:center; gap:8px }
+.nbar .nb-btn{ height:42px; border-radius:999px; border:1px solid var(--nb-line); background:var(--nb-bg); color:var(--nb-ink); font:700 .95rem "Rubik",system-ui,sans-serif; cursor:pointer; display:inline-flex; align-items:center; justify-content:center; transition:background-color .2s ease; transform:none!important }
+.nbar .nb-btn:hover{ background:var(--nb-soft) }
+.nbar .nb-ico{ width:42px; padding:0; font-size:1.1rem }
+.nbar .nb-ico[hidden]{ display:none }
+.nbar .nb-lang{ padding:7px 14px }
+.nbar a:focus-visible,.nbar button:focus-visible{ outline:3px solid var(--nb-acc); outline-offset:2px }
+@media (max-width:1000px){ .nbar .nb-links a{ padding:8px 9px; font-size:.95rem } }
+@media (max-width:899px){
+  :root{ --nb-h:113px }
+  .nbar .nb-wrap{ height:auto; flex-wrap:wrap; padding:10px 14px 0; row-gap:8px }
+  .nbar .nb-brand{ font-size:1.25rem }
+  .nbar .nb-links{ position:static; transform:none; order:3; flex:1 0 100%; justify-content:flex-start; overflow-x:auto; scrollbar-width:none; padding-bottom:8px }
+  .nbar .nb-links::-webkit-scrollbar{ display:none }
+  .nbar .nb-links a:first-child{ margin-inline-start:auto } .nbar .nb-links a:last-child{ margin-inline-end:auto }
+  .nbar .nb-brand{ min-width:0 } .nbar .nb-tools{ flex:none; gap:6px }
+  .nbar .nb-links a{ padding:7px 9px; font-size:.9rem }
+  .nbar .nb-btn{ height:40px } .nbar .nb-ico{ width:40px } .nbar .nb-lang{ padding:6px 12px; font-size:.88rem }
+}
+@media (max-width:480px){ .nbar .nb-lang{ min-width:44px; padding:0 10px; font-size:0 } .nbar .nb-lang::after{ content:attr(data-short); font-size:.88rem } }
