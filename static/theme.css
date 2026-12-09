@@ -76,3 +76,8 @@ html.nk-still .sk-scene *,html.nk-still .sk-bgfx i{ animation:none!important }
 header.site-head{ position:sticky!important; top:0; z-index:60 }
 header.site-head nav a{ transform:none!important; transition:background-color .2s ease,color .2s ease!important }
 @media (min-width:1100px){ header.site-head{ position:sticky!important } header.site-head > nav{ position:absolute!important; left:50%; top:50%; transform:translate(-50%,-50%)!important; margin:0!important } }
+
+/* accessibility button: soft pastel in this site's own colors */
+.nk-tab,#a11y-btn{background:linear-gradient(135deg,#C6F0EC,#E1DAFF)!important;color:#3A3345!important;border-color:#fff!important;box-shadow:0 10px 24px rgba(58,51,69,.16)!important}
+html[data-theme="dark"] body .nk-tab,html[data-theme="dark"] body #a11y-btn{background:linear-gradient(135deg,#C6F0EC,#E1DAFF)!important;color:#3A3345!important;border-color:rgba(255,255,255,.55)!important;filter:brightness(.9)}
+html[data-theme="dark"] body,body.dark{background:radial-gradient(900px 600px at 100% 0,#163a3d 0,transparent 60%),radial-gradient(800px 600px at 0 100%,#2a2350 0,transparent 60%),#10191f!important}

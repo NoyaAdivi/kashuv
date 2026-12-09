@@ -4,7 +4,7 @@
 
 <p align="center"><a href="README.he.md"><img src="docs/readme/lang-he.svg" height="44" alt="לגרסה בעברית"></a></p>
 
-<p align="center" id="sk-design"><b>🎨 <a href="static/theme.css">Its own design</a>:</b> a sound studio: aqua and violet, headphones, a dancing waveform and caption words that appear like live subtitles.<br>The menu sits in the middle of the top bar and never moves, next to plain language and dark mode buttons.</p>
+<p align="center" id="sk-design"><b>🎨 <a href="static/theme.css">Its own design</a>:</b> a sound studio: aqua and violet, headphones, a dancing waveform and caption words that appear like live subtitles.<br>The menu sits in the middle of the top bar and never moves, next to plain language and dark mode buttons. The draggable accessibility button wears the same soft pastels.</p>
 
 <p align="center">
   <a href="https://noyaadivi.github.io/kashuv/"><img src="https://img.shields.io/badge/Try_the_live_demo-FBD5E0?style=for-the-badge&logo=googlechrome&logoColor=A03A5C" alt="Try the live demo"></a>
