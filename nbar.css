@@ -35,3 +35,11 @@ html.has-nbar{ scroll-padding-top:calc(var(--nb-h) + 12px) }
   .nbar .nb-btn{ height:40px } .nbar .nb-ico{ width:40px } .nbar .nb-lang{ padding:6px 12px; font-size:.88rem }
 }
 @media (max-width:480px){ .nbar .nb-lang{ min-width:44px; padding:0 10px; font-size:0 } .nbar .nb-lang::after{ content:attr(data-short); font-size:.88rem } }
+
+/* menu: every item has a soft tint, the current page is a deeper tint, and words never stick together */
+.nbar .nb-links{ gap:6px }
+.nbar .nb-links a{ display:inline-flex; align-items:center; gap:6px; background:color-mix(in srgb,var(--nb-soft) 75%,var(--nb-bg)) }
+.nbar .nb-links a:hover{ background:var(--nb-soft) }
+.nbar .nb-links a.on{ background:color-mix(in srgb,var(--nb-acc) 24%,var(--nb-bg)); color:color-mix(in srgb,var(--nb-acc) 65%,#000) }
+html[data-theme="dark"] .nbar .nb-links a.on,html.dark .nbar .nb-links a.on,body.dark .nbar .nb-links a.on{ background:color-mix(in srgb,var(--nb-acc) 30%,var(--nb-bg)); color:var(--nb-ink) }
+@media (max-width:899px){ .nbar .nb-links{ gap:5px } }

@@ -41,7 +41,7 @@
 </table>
 
 <p align="center">
-  <a href="#run-locally"><img src="docs/images/Banner-he.jpg" width="100%" alt="Kashuv: זום חי ועמוד סיכום"></a>
+  <a href="#run-locally"><img src="docs/social/kashuv-github-he.png" width="100%" alt="Kashuv: זום חי ועמוד סיכום"></a>
 </p>
 
 <a name="highlights"></a>
@@ -84,7 +84,7 @@
 <p align="center"><a href="#how-it-works"><img src="docs/readme/screens-he.svg" width="100%" alt="תראו את זה בפעולה"></a></p>
 
 <p align="center">
-  <a href="https://noyaadivi.github.io/kashuv/"><img src="docs/images/kashuv-screens-he.jpg" width="100%" alt="זום חי במצב כהה לצד סיכום מוכן במצב בהיר"></a>
+  <a href="https://noyaadivi.github.io/kashuv/"><img src="docs/social/screenshot-he.png" width="100%" alt="זום חי במצב כהה לצד סיכום מוכן במצב בהיר"></a>
 </p>
 
 <p align="center">

@@ -39,7 +39,7 @@
 </table>
 
 <p align="center">
-  <a href="#run-locally"><img src="docs/images/Banner.jpg" width="100%" alt="Kashuv live mode and summary page"></a>
+  <a href="#run-locally"><img src="docs/social/kashuv-github-en.png" width="100%" alt="Kashuv live mode and summary page"></a>
 </p>
 
 <a name="highlights"></a>
@@ -82,7 +82,7 @@
 <p align="center"><a href="#how-it-works"><img src="docs/readme/screens-en.svg" width="100%" alt="See it in action"></a></p>
 
 <p align="center">
-  <a href="https://noyaadivi.github.io/kashuv/"><img src="docs/images/kashuv-screens.jpg" width="100%" alt="Kashuv live mode in dark mode next to a finished summary in light mode"></a>
+  <a href="https://noyaadivi.github.io/kashuv/"><img src="docs/social/screenshot-en.png" width="100%" alt="Kashuv live mode in dark mode next to a finished summary in light mode"></a>
 </p>
 
 <p align="center">

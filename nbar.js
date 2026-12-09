@@ -8,7 +8,7 @@
   let bar, links, langB, themeB, srcs = [], raf = 0;
 
   function visible(el) { return !el.closest('[hidden]') && !el.hidden; }
-  function label(el) { const t = el.querySelector('.tn-t, b, span:not([aria-hidden])'); return ((t && !t.closest('[aria-hidden="true"]') ? t : el).textContent || '').replace(/\s+/g, ' ').trim(); }
+  function label(el) { const t = el.querySelector('.tn-t, b, span:not([aria-hidden])'); const base = t && !t.closest('[aria-hidden="true"]') ? t : el; const parts = []; const w = document.createTreeWalker(base, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) { const s = n.textContent.trim(); if (s) parts.push(s); } return parts.join(' ').replace(/\s+/g, ' ').trim(); }
   function isOn(el) { return el.classList.contains('on') || el.classList.contains('active') || el.getAttribute('aria-current') === 'page' || el.getAttribute('aria-current') === 'location'; }
 
   function build() {

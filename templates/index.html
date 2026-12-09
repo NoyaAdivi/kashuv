@@ -21,7 +21,7 @@
     // apply saved theme and accessibility settings before the first paint
     try {
       const p = JSON.parse(localStorage.getItem('kashuv-prefs') || '{}');
-      if (p.theme) document.documentElement.dataset.theme = p.theme;
+      if (p.theme) document.documentElement.dataset.theme = p.theme; else { const mq = matchMedia('(prefers-color-scheme: dark)'); document.documentElement.dataset.theme = mq.matches ? 'dark' : 'light'; mq.addEventListener('change', (e) => { try { if (!JSON.parse(localStorage.getItem('kashuv-prefs') || '{}').theme) document.documentElement.dataset.theme = e.matches ? 'dark' : 'light'; } catch (x) {} }); }
       for (const k of ['contrast', 'still', 'links', 'plain']) if (p[k]) document.documentElement.classList.add('a11y-' + k);
       if (p.size) document.documentElement.style.setProperty('--scale', p.size);
       if (localStorage.getItem('kashuv-lang') === 'en') { document.documentElement.lang = 'en'; document.documentElement.dir = 'ltr'; }
