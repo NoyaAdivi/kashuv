@@ -78,6 +78,17 @@ header.site-head nav a{ transform:none!important; transition:background-color .2
 @media (min-width:1100px){ header.site-head{ position:sticky!important } header.site-head > nav{ position:absolute!important; left:50%; top:50%; transform:translate(-50%,-50%)!important; margin:0!important } }
 
 /* accessibility button: soft pastel in this site's own colors */
-.nk-tab,#a11y-btn{background:linear-gradient(135deg,#C6F0EC,#E1DAFF)!important;color:#3A3345!important;border-color:#fff!important;box-shadow:0 10px 24px rgba(58,51,69,.16)!important}
-html[data-theme="dark"] body .nk-tab,html[data-theme="dark"] body #a11y-btn{background:linear-gradient(135deg,#C6F0EC,#E1DAFF)!important;color:#3A3345!important;border-color:rgba(255,255,255,.55)!important;filter:brightness(.9)}
+.nk-tab,#a11y-btn{background:#C6F0EC!important;color:#3A3345!important;border-color:#fff!important;box-shadow:0 10px 24px rgba(58,51,69,.16)!important}
+html[data-theme="dark"] body .nk-tab,html[data-theme="dark"] body #a11y-btn{background:#C6F0EC!important;color:#3A3345!important;border-color:rgba(255,255,255,.55)!important;filter:brightness(.9)}
 html[data-theme="dark"] body,body.dark{background:radial-gradient(900px 600px at 100% 0,#163a3d 0,transparent 60%),radial-gradient(800px 600px at 0 100%,#2a2350 0,transparent 60%),#10191f!important}
+
+/* polish: soft single-color buttons and readable text */
+.na-chip[aria-pressed=true]{background:#C6F0EC!important;color:#3A3345!important;border-color:transparent!important;box-shadow:0 6px 16px rgba(58,51,69,.12)!important}
+html:not([data-theme="dark"]) #health span.chip{color:rgb(135,90,4)!important}
+html:not([data-theme="dark"]) #health a.chip{color:rgb(102,72,219)!important}
+html:not([data-theme="dark"]) #tour-btn{color:rgb(102,72,219)!important}
+html:not([data-theme="dark"]) section.choices div.card.choice span.choice-tag{color:rgb(102,72,219)!important}
+html:not([data-theme="dark"]) section.choices div.card.choice a.btn.lilac{color:rgb(13,106,110)!important}
+html:not([data-theme="dark"]) a.card.pop div.chips span.chip{color:rgb(102,72,219)!important}
+html:not([data-theme="dark"]) #faq div.na-head span.na-eye{color:rgb(99,82,219)!important}
+html:not([data-theme="dark"]) button.na-q span.na-t span.na-tag{color:rgb(99,82,219)!important}
