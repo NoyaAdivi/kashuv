@@ -43,3 +43,13 @@ html.has-nbar{ scroll-padding-top:calc(var(--nb-h) + 12px) }
 .nbar .nb-links a.on{ background:color-mix(in srgb,var(--nb-acc) 24%,var(--nb-bg)); color:color-mix(in srgb,var(--nb-acc) 65%,#000) }
 html[data-theme="dark"] .nbar .nb-links a.on,html.dark .nbar .nb-links a.on,body.dark .nbar .nb-links a.on{ background:color-mix(in srgb,var(--nb-acc) 30%,var(--nb-bg)); color:var(--nb-ink) }
 @media (max-width:899px){ .nbar .nb-links{ gap:5px } }
+
+/* signature animation for this site: a flowing pastel menu pill and a little traveller on the bar line */
+.nbar{--nb-g1:#CDEFE9;--nb-g2:#E4DDFB;--nb-g3:#FFE3EC;overflow:visible}
+html[data-theme="dark"] .nbar,html.dark .nbar,body.dark .nbar{--nb-g1:color-mix(in srgb,#CDEFE9 38%,var(--nb-bg));--nb-g2:color-mix(in srgb,#E4DDFB 38%,var(--nb-bg));--nb-g3:color-mix(in srgb,#FFE3EC 38%,var(--nb-bg))}
+.nbar .nb-links a.on{background:linear-gradient(90deg,var(--nb-g1),var(--nb-g2),var(--nb-g3),var(--nb-g1))!important;background-size:300% 100%!important;animation:nbFlow 7s linear infinite!important}
+.nbar .nb-brand b{background:linear-gradient(90deg,var(--nb-acc),color-mix(in srgb,var(--nb-acc) 55%,#e88aa8),var(--nb-acc));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent!important;animation:nbFlow 6s linear infinite!important}
+.nbar::after{content:"🎧";position:absolute;bottom:1px;right:-40px;font-size:15px;line-height:1;pointer-events:none;opacity:.9;animation:nbTrip 26s linear infinite;will-change:transform}
+@keyframes nbFlow{to{background-position:300% 0}}
+@keyframes nbTrip{0%{transform:translateX(0) translateY(0) rotate(-6deg)}25%{transform:translateX(calc((-100vw - 60px) * .25)) translateY(-4px) rotate(6deg)}50%{transform:translateX(calc((-100vw - 60px) * .5)) translateY(0) rotate(-6deg)}75%{transform:translateX(calc((-100vw - 60px) * .75)) translateY(-4px) rotate(6deg)}100%{transform:translateX(calc(-100vw - 60px)) translateY(0) rotate(-6deg)}}
+@media (prefers-reduced-motion:reduce){.nbar .nb-links a.on,.nbar .nb-brand b{animation:none!important}.nbar::after{display:none}}
