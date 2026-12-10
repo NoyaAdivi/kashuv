@@ -53,3 +53,6 @@ html[data-theme="dark"] .nbar,html.dark .nbar,body.dark .nbar{--nb-g1:color-mix(
 @keyframes nbFlow{to{background-position:300% 0}}
 @keyframes nbTrip{0%{transform:translateX(0) translateY(0) rotate(-6deg)}25%{transform:translateX(calc((-100vw - 60px) * .25)) translateY(-4px) rotate(6deg)}50%{transform:translateX(calc((-100vw - 60px) * .5)) translateY(0) rotate(-6deg)}75%{transform:translateX(calc((-100vw - 60px) * .75)) translateY(-4px) rotate(6deg)}100%{transform:translateX(calc(-100vw - 60px)) translateY(0) rotate(-6deg)}}
 @media (prefers-reduced-motion:reduce){.nbar .nb-links a.on,.nbar .nb-brand b{animation:none!important}.nbar::after{display:none}}
+
+/* the floating back-to-top button never covers the GitHub link under the FAQ on phones */
+@media (max-width:640px){.na-more{padding-inline:58px!important}}
