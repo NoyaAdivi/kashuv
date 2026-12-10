@@ -137,15 +137,17 @@ window.__NF={"repo": "https://github.com/NoyaAdivi/kashuv", "privHe": "הכל ר
     var host = d.querySelector('footer.site-foot') || d.querySelector('body > footer') || d.querySelector('footer');
     if (!host) { host = d.createElement('footer'); d.body.appendChild(host); }
     host.classList.add('nf-host');
-    render(host);
-    host.addEventListener('click', function (e) {
+    var mount = d.createElement('footer'); mount.className = 'nf-mount';
+    d.body.appendChild(mount);
+    render(mount);
+    mount.addEventListener('click', function (e) {
       var a = e.target.closest && e.target.closest('[data-nf]');
       if (a) { e.preventDefault(); var k = a.getAttribute('data-nf'), o = own(k); if (o) o.click(); else openDlg(k); return; }
       if (e.target.closest && e.target.closest('.nf-brand')) { e.preventDefault(); scrollTo({ top: 0, behavior: 'smooth' }); }
     });
-    new MutationObserver(function () { render(host); }).observe(d.documentElement, { attributes: true, attributeFilter: ['lang', 'dir'] });
-    new MutationObserver(function () { if (!host.querySelector('.nfoot')) render(host); }).observe(host, { childList: true });
-    if (!NF.logo) { setTimeout(function () { render(host); }, 60); addEventListener('load', function () { render(host); }); }
+    new MutationObserver(function () { render(mount); }).observe(d.documentElement, { attributes: true, attributeFilter: ['lang', 'dir'] });
+    new MutationObserver(function () { if (!mount.querySelector('.nfoot')) render(mount); }).observe(mount, { childList: true });
+    if (!NF.logo) { setTimeout(function () { render(mount); }, 60); addEventListener('load', function () { render(mount); }); }
   }
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', init); else init();
 })();

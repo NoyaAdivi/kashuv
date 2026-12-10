@@ -58,24 +58,24 @@ html[data-theme="dark"] .nbar,html.dark .nbar,body.dark .nbar{--nb-g1:color-mix(
 @media (max-width:640px){.na-more{padding-inline:58px!important}}
 
 /* nfoot: one shared footer row */
-.nf-host{padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important;min-height:0!important;margin-top:32px!important}
-.nf-host>:not(.nfoot){display:none!important}
-.nfoot{padding-bottom:72px;border-top:1px solid color-mix(in srgb,var(--nb-ink,#2b2b3a) 10%,transparent);background:color-mix(in srgb,var(--nb-bg,#fff) 70%,transparent);font-family:inherit;color:var(--nb-ink,#2b2b3a)}
-.nf-in{max-width:1240px;margin:0 auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:10px 22px;flex-wrap:wrap}
-.nf-a{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.nf-brand{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:16px;color:inherit!important;text-decoration:none!important}
+.nf-host{display:none!important}
+.nf-mount{display:block;width:100%;grid-column:1/-1;flex:0 0 auto;margin:40px 0 0;padding:0;border:0;background:none;box-shadow:none;position:relative;z-index:1}
+.nfoot{border-top:1px solid color-mix(in srgb,var(--nb-ink,#2b2b3a) 10%,transparent);background:color-mix(in srgb,var(--nb-bg,#fff) 75%,transparent);color:var(--nb-ink,#2b2b3a);font-family:inherit}
+.nf-in{box-sizing:border-box;width:100%;max-width:1280px;margin:0 auto;padding:14px 84px;display:flex;align-items:center;justify-content:space-between;gap:10px 24px;flex-wrap:nowrap}
+.nf-a{display:flex;align-items:center;gap:14px;flex:0 0 auto}
+.nf-brand{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:16px;color:inherit!important;text-decoration:none!important;white-space:nowrap}
 .nf-brand img{width:26px;height:26px}
-.nf-by{font-size:13px;opacity:.8;display:inline-flex;align-items:center;gap:6px}
-.nf-pill{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--nb-acc,#6f63d0) 14%,var(--nb-bg,#fff));color:inherit!important;font-weight:700;text-decoration:none!important;opacity:1}
+.nf-by{font-size:13px;display:inline-flex;align-items:center;gap:6px;white-space:nowrap;opacity:.85}
+.nf-pill{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,var(--nb-acc,#6f63d0) 14%,var(--nb-bg,#fff));color:inherit!important;font-weight:700;text-decoration:none!important}
 .nf-pill svg{color:#0a66c2}
-.nf-legal{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px}
-.nf-legal a{color:inherit!important;opacity:.75;text-decoration:none!important}
+.nf-legal{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 16px;font-size:13px;flex:1 1 auto}
+.nf-legal a{color:inherit!important;opacity:.75;text-decoration:none!important;white-space:nowrap}
 .nf-legal a:hover,.nf-legal a:focus-visible{opacity:1;text-decoration:underline!important}
-.nf-soc{display:flex;gap:8px}
+.nf-soc{display:flex;gap:8px;flex:0 0 auto}
 .nf-ic{width:38px;height:38px;display:inline-grid;place-items:center;border-radius:12px;border:1px solid color-mix(in srgb,var(--nb-ink,#2b2b3a) 12%,transparent);background:var(--nb-bg,#fff);color:inherit!important}
 .nf-ic:hover,.nf-ic:focus-visible{border-color:var(--nb-acc,#6f63d0);color:var(--nb-acc,#6f63d0)!important}
 .nfoot a:focus-visible,.nf-dlg button:focus-visible,.nf-dlg a:focus-visible{outline:2px solid var(--nb-acc,#6f63d0);outline-offset:2px}
-@media (max-width:760px){.nf-in{flex-direction:column;justify-content:center;text-align:center;padding:16px 16px 18px}.nf-a,.nf-legal{justify-content:center}}
+@media (max-width:980px){.nf-in{flex-wrap:wrap;justify-content:center;padding:16px 20px 84px;text-align:center}.nf-a{justify-content:center;flex-wrap:wrap}.nf-legal{flex-basis:100%;order:2}.nf-soc{order:3}}
 .nf-dlg{border:0;border-radius:20px;padding:0;max-width:min(560px,92vw);width:100%;color:var(--nb-ink,#2b2b3a);background:var(--nb-bg,#fff);box-shadow:0 24px 60px rgba(30,30,60,.22);font-family:inherit}
 .nf-dlg::backdrop{background:rgba(30,30,60,.35);backdrop-filter:blur(2px)}
 .nf-dc{padding:22px 24px 20px;position:relative;line-height:1.65;font-size:15px;max-height:80vh;overflow:auto}
